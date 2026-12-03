@@ -15,7 +15,7 @@ public class DataEntryProcessor {
 
         return strategy.process(input);
     }
-
+    /* 
     // TODO: REMOVE this entire method and SPLIT the logic below
     // into three classes that implement DataProcessingStrategy:
     // 1. PatientDataStrategy
@@ -65,4 +65,5 @@ public class DataEntryProcessor {
 
         return "Unknown data type!";
     }
+    */
 }
